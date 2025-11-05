@@ -1,0 +1,10 @@
+body{
+    background-image:url('shutterstock_125115182-1-1024x681.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    font-size: larger;
+    font-family: cursive;
+    font-style: italic;
+}
